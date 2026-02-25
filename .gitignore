@@ -1,0 +1,13 @@
+# Secrets — never commit
+.env.local
+.env.local.secrets
+.env.*.secrets
+.env.secrets
+
+# Local test data overrides
+*.local.json
+
+# Runtime artifacts
+.glubean/
+results/
+*.result.json

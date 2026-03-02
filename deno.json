@@ -1,13 +1,19 @@
 {
   "imports": {
-    "@glubean/sdk": "npm:@jsr/glubean__sdk@^0.11.7"
+    "@glubean/sdk": "npm:@jsr/glubean__sdk@^0.12.0"
   },
   "tasks": {
     "explore:github": "glubean run explore/github --result-json results/github.result.json",
     "explore:stripe": "glubean run explore/stripe --result-json results/stripe.result.json",
     "explore:openai": "glubean run explore/openai --result-json results/openai.result.json",
     "explore:resend": "glubean run explore/resend --result-json results/resend.result.json",
-    "explore:all": "glubean run explore --result-json results/all.result.json"
+    "explore:all": "glubean run explore --result-json results/all.result.json",
+    "explore:glubean": "glubean run explore/glubean --result-json results/glubean.result.json",
+    "test": "glubean run tests --result-json results/tests.result.json",
+    "test:platform": "glubean run tests/platform.test.ts --result-json results/platform.result.json",
+    "test:artifacts": "glubean run tests/artifacts.test.ts --result-json results/artifacts.result.json",
+    "test:smoke": "glubean run tests --tags smoke --result-json results/smoke.result.json",
+    "test:upload": "glubean run tests --upload --result-json results/tests.result.json"
   },
   "glubean": {
     "run": {

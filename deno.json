@@ -1,6 +1,6 @@
 {
   "imports": {
-    "@glubean/sdk": "npm:@jsr/glubean__sdk@^0.12.0"
+    "@glubean/sdk": "jsr:@glubean/sdk@^0.12.0"
   },
   "tasks": {
     "explore:github": "glubean run explore/github --result-json results/github.result.json",

@@ -1,70 +1,42 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@glubean/sdk@0.11": "0.11.1",
-    "jsr:@glubean/sdk@0.12": "0.12.1",
-    "jsr:@std/cli@1": "1.0.27",
-    "npm:@jsr/glubean__sdk@0.12": "0.12.1",
+    "jsr:@glubean/sdk@0.12": "0.12.5",
+    "jsr:@std/internal@^1.0.12": "1.0.12",
+    "jsr:@std/path@1": "1.1.4",
+    "jsr:@std/yaml@1": "1.0.12",
     "npm:ky@^1.14.0": "1.14.3"
   },
   "jsr": {
-    "@glubean/runner@0.11.4": {
-      "integrity": "f1e3f5bb0ac4a5137deaa34fdcbfe093dce8e00e108ab952a488bcf18f750bdf",
+    "@glubean/sdk@0.12.5": {
+      "integrity": "1f4968773ea07f624fa5bde050ff9dfc3c8eea455f59ee47071c4c2f7df6a0f6",
       "dependencies": [
-        "jsr:@glubean/sdk@0.11",
-        "jsr:@std/cli",
+        "jsr:@std/path",
+        "jsr:@std/yaml",
         "npm:ky"
       ]
     },
-    "@glubean/runner@0.12.2": {
-      "integrity": "43658baa53a636c81a8d52dbc634a68910c9f585e25225e56ef7736e58409d23",
+    "@std/internal@1.0.12": {
+      "integrity": "972a634fd5bc34b242024402972cd5143eac68d8dffaca5eaa4dba30ce17b027"
+    },
+    "@std/path@1.1.4": {
+      "integrity": "1d2d43f39efb1b42f0b1882a25486647cb851481862dc7313390b2bb044314b5",
       "dependencies": [
-        "jsr:@glubean/sdk@0.12",
-        "jsr:@std/cli",
-        "npm:ky"
+        "jsr:@std/internal"
       ]
     },
-    "@glubean/sdk@0.11.1": {
-      "integrity": "927d7fb3124d98b6485762d54ed6f11662b7becf101a25553da8fc1b4cce2ecf"
-    },
-    "@glubean/sdk@0.12.1": {
-      "integrity": "56b8b724d83ad1b14dc0ba75d8476e802bb3c0fccc05e1fca95c4707f8275f35"
-    },
-    "@std/cli@1.0.27": {
-      "integrity": "eba97edd0891871a7410e835dd94b3c260c709cca5983df2689c25a71fbe04de"
+    "@std/yaml@1.0.12": {
+      "integrity": "7deabca4545bcedd07c5f69ea53acea71b8b4c67562f224e17b90d75944cb20c"
     }
   },
   "npm": {
-    "@jsr/glubean__sdk@0.12.1": {
-      "integrity": "sha512-gtqlgdj7een9O3qkQWqTRJi7tySBxaR8xWvfsXkgCoAiCVRFWDUdz2uxcPOpxb2DbLq0ntBcBocQPqj2l0f+6g==",
-      "dependencies": [
-        "@jsr/std__path",
-        "@jsr/std__yaml"
-      ],
-      "tarball": "https://npm.jsr.io/~/11/@jsr/glubean__sdk/0.12.1.tgz"
-    },
-    "@jsr/std__internal@1.0.12": {
-      "integrity": "sha512-6xReMW9p+paJgqoFRpOE2nogJFvzPfaLHLIlyADYjKMUcwDyjKZxryIbgcU+gxiTygn8yCjld1HoI0ET4/iZeA==",
-      "tarball": "https://npm.jsr.io/~/11/@jsr/std__internal/1.0.12.tgz"
-    },
-    "@jsr/std__path@1.1.4": {
-      "integrity": "sha512-SK4u9H6NVTfolhPdlvdYXfNFefy1W04AEHWJydryYbk+xqzNiVmr5o7TLJLJFqwHXuwMRhwrn+mcYeUfS0YFaA==",
-      "dependencies": [
-        "@jsr/std__internal"
-      ],
-      "tarball": "https://npm.jsr.io/~/11/@jsr/std__path/1.1.4.tgz"
-    },
-    "@jsr/std__yaml@1.0.12": {
-      "integrity": "sha512-pz/BisWZWH16JvLJBwrNwUwfIsRnf9qniMrmI6Z3vIAcVRVFcA5+i4o6z6QqsMKqFzjlB66WZE+jSyujT/RvRg==",
-      "tarball": "https://npm.jsr.io/~/11/@jsr/std__yaml/1.0.12.tgz"
-    },
     "ky@1.14.3": {
       "integrity": "sha512-9zy9lkjac+TR1c2tG+mkNSVlyOpInnWdSMiue4F+kq8TwJSgv6o8jhLRg8Ho6SnZ9wOYUq/yozts9qQCfk7bIw=="
     }
   },
   "workspace": {
     "dependencies": [
-      "npm:@jsr/glubean__sdk@0.12"
+      "jsr:@glubean/sdk@0.12"
     ]
   }
 }

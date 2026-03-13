@@ -41,7 +41,7 @@ Fork the repo, add your keys, and run.
 ## Run all
 
 ```bash
-deno task explore:all
+npm run explore:all
 ```
 
 ## Glubean Platform Tests
@@ -52,10 +52,10 @@ auth, run ingestion, event retrieval, and artifact upload/download.
 
 ```bash
 # Run locally
-deno task test
+npm test
 
 # Run and upload results to dashboard
-deno task test:upload
+npm run test:upload
 ```
 
 The `explore/glubean/` directory has read-only smoke tests for learning the API
